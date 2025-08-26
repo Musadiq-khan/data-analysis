@@ -1,0 +1,16 @@
+you might find this error in the project, this is due to missing dataset sheet of car details which can be downloaded from kaggle 
+here is the link if you want to download the data set 
+                              👇🏼
+https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho
+
+
+
+NameError                                 Traceback (most recent call last)
+/tmp/ipython-input-4159256413.py in <cell line: 0>()
+----> 1 df = pd.read_csv("CAR DETAILS FROM CAR DEKHO.csv")
+      2 
+      3 print(df.head())
+      4 print(df.info())
+      5 print(df.describe())
+
+NameError: name 'pd' is not defined
